@@ -120,3 +120,9 @@ redirect_from:
 <sup>✉</sup> Corresponding author
 
 
+# Academic service
+### JOURNAL REVIEWER
+IEEE TSE
+
+### PROGRAM COMMITTEES
+ICSE Tool Demo 2027
