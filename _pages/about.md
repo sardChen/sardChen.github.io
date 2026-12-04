@@ -27,7 +27,6 @@ redirect_from:
 
 
 
-
 # 🔥 News
 
 * *2026.09*:  🎉🎉 Our paper "TrapFuzz: Understanding and Detecting Recovery Failure Issues in Multi-Trap Mechanisms of RISC-V CPUs” was accepted by **Asplos 2027**! 
@@ -127,4 +126,4 @@ IEEE TSE
 ### PROGRAM COMMITTEES
 ICSE Tool Demo 2027
 
-FSE 2027 Industry
+FSE Industry 2027
